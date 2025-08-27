@@ -1,6 +1,6 @@
 # Por princípios fundamentais: Hot Reloading
 
-Vídeo no youtube:
+Vídeo no youtube: https://www.youtube.com/watch?v=abbK9asGmio
 
 # Referências:
 - [Hot Reload Gameplay Code ✨ Odin Programming Language](https://www.youtube.com/watch?v=HY6Dv0Fbu14&t=20s)
